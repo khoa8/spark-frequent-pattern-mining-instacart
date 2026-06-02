@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Data files
+data/*.csv
+data/*.zip
+data/*.tar
+data/*.tar.gz
+data/raw/
+data/processed/
+!data/README.md
+
+# Spark artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+_SUCCESS
+
+# Outputs
+outputs/
+*.parquet
+*.orc
+
+# Logs
+*.log
